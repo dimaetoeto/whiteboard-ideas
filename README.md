@@ -68,7 +68,7 @@ python3 -m unittest -v test_sync_journal
 
 ## Licence
 
-Code and text: [MIT](LICENSE). The notes come from my project documents, and AI agents (Claude Code and Codex) wrote much of the code and helped with the text. Not affiliated with tldraw.
+Code and text: [MIT](LICENSE). The notes come from my project documents. Not affiliated with tldraw.
 
 ## По-русски
 
